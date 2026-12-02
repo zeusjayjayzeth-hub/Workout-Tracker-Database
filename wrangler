@@ -1,0 +1,9 @@
+name = "workout-tracker-database"
+main = "index.html"
+compatibility_date = "2026-12-02"
+
+[[d1_databases]]:
+    "binding": "DB",
+    "database_name": "workout_trackee",
+    "database_id": "5e3ded04-13e5-42b7-bc72-c1a05c60a996"
+ 
